@@ -1,0 +1,7 @@
+{
+  "name": "INV OS",
+  "description": "A sophisticated stock management application designed to track office supplies across multiple vendors with real-time status updates and user management.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
